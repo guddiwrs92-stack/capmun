@@ -1,0 +1,6 @@
+{
+  "name": "OCSE MUN 2026",
+  "description": "Official website for Orchids Central School of Excellence Model United Nations 2026 in Jodhpur, Rajasthan, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
