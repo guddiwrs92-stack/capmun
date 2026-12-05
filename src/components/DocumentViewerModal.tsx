@@ -56,13 +56,13 @@ export const DocumentViewerModal: React.FC<DocumentViewerModalProps> = ({ resour
         {/* Document Content Sample Preview */}
         <div className="p-6 rounded-2xl bg-[#071426] border border-white/10 space-y-4 mb-6 text-xs sm:text-sm text-slate-300 font-mono leading-relaxed max-h-80 overflow-y-auto">
           <div className="text-center font-serif text-[#D6B36A] font-bold text-base mb-4 font-sans">
-            ORCHIDS CENTRAL SCHOOL OF EXCELLENCE MUN 2026<br />
+            ORCHIDS CENTRAL SCHOOL OF EXCELLENCE • CAPMUN 2026<br />
             <span className="text-xs text-slate-400 uppercase tracking-widest">{resource.title}</span>
           </div>
 
           <p>
             <strong>SECTION I: EXECUTIVE SUMMARY</strong><br />
-            Welcome to the official {resource.title.toLowerCase()} for OCSE MUN 2026. Delegates are expected to thoroughly review all guidelines contained herein prior to committee sessions.
+            Welcome to the official {resource.title.toLowerCase()} for CAPMUN 2026. Delegates are expected to thoroughly review all guidelines contained herein prior to committee sessions.
           </p>
 
           <p>

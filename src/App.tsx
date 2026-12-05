@@ -36,14 +36,22 @@ import { OrganizerControls } from './components/OrganizerControls';
 
 export default function App() {
   const [config, setConfig] = useState<ConferenceConfig>(() => {
-    const saved = localStorage.getItem('ocse_mun_config');
+    // Clear out any obsolete cached configs containing old shortName
+    const saved = localStorage.getItem('capmun_config_v2');
     if (saved) {
       try {
-        return JSON.parse(saved);
+        const parsed = JSON.parse(saved);
+        if (parsed.shortName?.includes('OCSE')) {
+          parsed.shortName = 'CAPMUN 2026';
+        }
+        return parsed;
       } catch (e) {
         return initialConferenceConfig;
       }
     }
+    // Clean old localStorage key if present
+    localStorage.removeItem('ocse_mun_config');
+    localStorage.removeItem('capmun_config');
     return initialConferenceConfig;
   });
 
@@ -56,7 +64,7 @@ export default function App() {
 
   // Save config changes to local storage
   useEffect(() => {
-    localStorage.setItem('ocse_mun_config', JSON.stringify(config));
+    localStorage.setItem('capmun_config_v2', JSON.stringify(config));
   }, [config]);
 
   // Dark mode HTML class handler
@@ -100,7 +108,9 @@ export default function App() {
 
   const handleResetConfig = () => {
     setConfig(initialConferenceConfig);
+    localStorage.removeItem('capmun_config_v2');
     localStorage.removeItem('ocse_mun_config');
+    localStorage.removeItem('capmun_config');
   };
 
   const handleOpenRegistration = (type: RegistrationType = 'delegate', committeeCode?: string) => {
@@ -146,7 +156,7 @@ export default function App() {
         {/* 2. Intro */}
         <IntroSection isDarkMode={isDarkMode} />
 
-        {/* 3. About OCSE MUN */}
+        {/* 3. About CAPMUN */}
         <AboutSection config={config} isDarkMode={isDarkMode} />
 
         {/* 4. Secretary General Message */}

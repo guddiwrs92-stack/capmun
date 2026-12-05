@@ -14,7 +14,7 @@ export const InstagramSection: React.FC<InstagramSectionProps> = ({ config, isDa
       image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80',
       likes: '248',
       comments: '34',
-      caption: 'Preparations underway for OCSE MUN 2026! Delegate registration is officially open.'
+      caption: 'Preparations underway for CAPMUN 2026! Delegate registration is officially open.'
     },
     {
       id: '2',

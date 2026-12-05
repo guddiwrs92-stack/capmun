@@ -2,7 +2,7 @@ import { Committee, ConferenceConfig, DaySchedule, FAQItem, GalleryItem, Resourc
 
 export const initialConferenceConfig: ConferenceConfig = {
   eventTitle: "Orchids Central School of Excellence Model United Nations 2026",
-  shortName: "OCSE MUN 2026",
+  shortName: "CAPMUN 2026",
   schoolName: "Orchids Central School of Excellence",
   tagline: "Where Voices Shape the World",
   city: "Jodhpur",
@@ -147,7 +147,7 @@ export const initialSecretariat: SecretariatMember[] = [
     name: "[SECRETARY GENERAL NAME]",
     role: "Secretary-General",
     category: "secretariat",
-    bio: "Leading the conference direction, vision, and diplomatic standards of OCSE MUN 2026.",
+    bio: "Leading the conference direction, vision, and diplomatic standards of CAPMUN 2026.",
     image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80"
   },
   {
@@ -230,7 +230,7 @@ export const initialResources: ResourceItem[] = [
   {
     id: "rop",
     title: "RULES OF PROCEDURE",
-    description: "Official OCSE MUN parliamentary procedures, motion guides, and voting rules.",
+    description: "Official CAPMUN parliamentary procedures, motion guides, and voting rules.",
     category: "Procedure",
     fileSize: "PDF • ~1.1 MB",
     type: "pdf"
@@ -295,7 +295,7 @@ export const initialFaqs: FAQItem[] = [
   {
     category: "Eligibility",
     question: "Who can participate?",
-    answer: "OCSE MUN 2026 is open to middle school, high school, and senior secondary school students across India. Both independent delegates and school delegations are warmly invited."
+    answer: "CAPMUN 2026 is open to middle school, high school, and senior secondary school students across India. Both independent delegates and school delegations are warmly invited."
   },
   {
     category: "Experience",
@@ -310,7 +310,7 @@ export const initialFaqs: FAQItem[] = [
   {
     category: "Fees",
     question: "What is the registration fee?",
-    answer: "The registration fee for OCSE MUN 2026 is [REGISTRATION FEE]. It covers delegate kit, official credentials, background guides, high tea, lunch on both conference days, and certificate of participation."
+    answer: "The registration fee for CAPMUN 2026 is [REGISTRATION FEE]. It covers delegate kit, official credentials, background guides, high tea, lunch on both conference days, and certificate of participation."
   },
   {
     category: "Allocations",

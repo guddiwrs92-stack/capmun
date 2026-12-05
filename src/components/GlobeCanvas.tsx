@@ -18,7 +18,7 @@ export const GlobeCanvas: React.FC = () => {
 
     // Cities lat/lng
     const cities = [
-      { name: 'Jodhpur (OCSE MUN)', lat: 26.2389, lng: 73.0243, isMain: true },
+      { name: 'Jodhpur (CAPMUN)', lat: 26.2389, lng: 73.0243, isMain: true },
       { name: 'New York (UN HQ)', lat: 40.7128, lng: -74.0060, isMain: false },
       { name: 'Geneva (UN)', lat: 46.2044, lng: 6.1432, isMain: false },
       { name: 'Vienna (UN)', lat: 48.2082, lng: 16.3738, isMain: false },
@@ -209,7 +209,7 @@ export const GlobeCanvas: React.FC = () => {
             // Label
             ctx.font = '600 12px "Plus Jakarta Sans", sans-serif';
             ctx.fillStyle = '#D6B36A';
-            ctx.fillText('Jodhpur (OCSE MUN)', c.proj.x + 10, c.proj.y + 4);
+            ctx.fillText('Jodhpur (CAPMUN)', c.proj.x + 10, c.proj.y + 4);
           } else {
             ctx.beginPath();
             ctx.arc(c.proj.x, c.proj.y, 2.5, 0, Math.PI * 2);

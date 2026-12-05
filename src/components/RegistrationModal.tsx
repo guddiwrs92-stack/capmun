@@ -48,7 +48,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
       setStep(step + 1);
     } else {
       // Submit registration
-      const randomRef = 'OCSE-MUN-' + Math.floor(100000 + Math.random() * 900000);
+      const randomRef = 'CAPMUN-' + Math.floor(100000 + Math.random() * 900000);
       setRegistrationRef(randomRef);
       setStep(4);
 
@@ -81,7 +81,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
             <span>OFFICIAL DELEGATE REGISTRATION</span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-serif font-bold">
-            OCSE MUN 2026 Registration
+            CAPMUN 2026 Registration
           </h2>
           <p className="text-xs sm:text-sm text-slate-400">
             Complete the form below to reserve your seat at the conference.
@@ -362,7 +362,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
                 REGISTRATION SUCCESSFUL
               </span>
               <h3 className="text-2xl font-serif font-bold text-white mt-1">
-                Welcome to OCSE MUN 2026!
+                Welcome to CAPMUN 2026!
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 mt-2 max-w-md mx-auto">
                 Thank you <strong>{fullName}</strong>. Your delegate registration application has been received and logged.

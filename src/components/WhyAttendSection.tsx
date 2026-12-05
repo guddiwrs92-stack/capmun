@@ -54,10 +54,10 @@ export const WhyAttendSection: React.FC<WhyAttendSectionProps> = ({ isDarkMode }
             TRANSFORMATIVE IMPACT
           </span>
           <h2 className="text-3xl sm:text-5xl font-serif font-extrabold tracking-tight mb-4">
-            Why OCSE MUN?
+            Why CAPMUN?
           </h2>
           <p className={`text-base sm:text-lg leading-relaxed ${isDarkMode ? 'text-slate-300' : 'text-slate-600'}`}>
-            Explore six compelling reasons why joining OCSE MUN 2026 is an indispensable step in your leadership journey.
+            Explore six compelling reasons why joining CAPMUN 2026 is an indispensable step in your leadership journey.
           </p>
         </div>
 

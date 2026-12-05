@@ -172,7 +172,7 @@ export const CommitteeDetailModal: React.FC<CommitteeDetailModalProps> = ({
               </button>
 
               <button
-                onClick={() => handleSimulatedDownload('OCSE_MUN_Rules_of_Procedure.pdf')}
+                onClick={() => handleSimulatedDownload('CAPMUN_Rules_of_Procedure.pdf')}
                 className="w-full py-3 px-4 rounded-xl border border-white/10 hover:border-[#1677FF] bg-slate-800/60 hover:bg-slate-800 text-slate-200 text-xs font-semibold flex items-center justify-between transition-colors group"
               >
                 <div className="flex items-center space-x-2">

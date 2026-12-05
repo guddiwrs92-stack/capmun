@@ -33,7 +33,7 @@ export const RegistrationSection: React.FC<RegistrationSectionProps> = ({
     {
       type: 'school' as RegistrationType,
       title: 'SCHOOL DELEGATION',
-      description: 'Bring your delegation to OCSE MUN with priority country assignments.',
+      description: 'Bring your delegation to CAPMUN with priority country assignments.',
       icon: Building,
       buttonText: 'REGISTER SCHOOL DELEGATION',
       accentColor: 'from-sky-600 to-[#0B1F3A]'
